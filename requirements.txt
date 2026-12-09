@@ -1,8 +1,9 @@
-streamlit
-pandas
-fpdf2
-streamlit-drawable-canvas
-Pillow
-gspread
-oauth2client
-google-api-python-client
+streamlit==1.68.0
+pandas==2.2.3
+pyarrow<25.0.0
+fpdf2==2.8.2
+pypdf==5.4.0
+pypdfium2==4.30.0
+Pillow==11.1.0
+google-api-python-client==2.160.0
+google-auth==2.38.0
